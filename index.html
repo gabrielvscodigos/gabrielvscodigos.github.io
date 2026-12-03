@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gabriel de Vasconcelos - Engenheiro de Software</title>
-  <meta name="description" content="Portfólio de Gabriel de Vasconcelos, Engenheiro de Software e Tech Lead. JavaScript, TypeScript, Python, React, Node.js e SQL.">
+  <meta name="description" content="Portfólio de Gabriel de Vasconcelos, Engenheiro de Software. JavaScript, TypeScript, Python, React, Node.js e SQL.">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -395,6 +395,9 @@
 
     .timeline ul li + li { margin-top: 4px; }
 
+    .timeline ul.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; padding-left: 0; list-style: none; }
+    .timeline ul.tags li { margin: 0; font-family: "JetBrains Mono", monospace; font-size: 12px; padding: 2px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); }
+
     .edu {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -486,8 +489,8 @@
       <h2><span class="pt">Sobre</span><span class="en">About</span></h2>
       <div class="about-grid">
         <div>
-          <p class="pt">Sou Engenheiro de Software, formado em Ciência da Computação pela <a href="https://portal.ufcg.edu.br/" target="_blank" rel="noopener"><b>Universidade Federal de Campina Grande (UFCG)</b></a>. Hoje atuo como Tech Lead na WORKS, unindo desenvolvimento, arquitetura de soluções e liderança técnica.</p>
-          <p class="en">I'm a Software Engineer with a B.Sc. in Computer Science from the <a href="https://portal.ufcg.edu.br/" target="_blank" rel="noopener"><b>Federal University of Campina Grande (UFCG)</b></a>. I currently work as Tech Lead at WORKS, combining development, solution architecture and technical leadership.</p>
+          <p class="pt">Sou Engenheiro de Software, formado em Ciência da Computação pela <a href="https://portal.ufcg.edu.br/" target="_blank" rel="noopener"><b>Universidade Federal de Campina Grande (UFCG)</b></a>. Hoje atuo como Engenheiro de Software na WORKS, unindo desenvolvimento e arquitetura de soluções.</p>
+          <p class="en">I'm a Software Engineer with a B.Sc. in Computer Science from the <a href="https://portal.ufcg.edu.br/" target="_blank" rel="noopener"><b>Federal University of Campina Grande (UFCG)</b></a>. I currently work as a Software Engineer at WORKS, combining development and solution architecture.</p>
 
           <p class="pt">Do levantamento de requisitos à arquitetura e à implementação. Trabalho principalmente com JavaScript e Python, além de TypeScript, React, Node.js e PostgreSQL, e tenho experiência com APIs, integração de sistemas e automação de processos. Gosto de construir soluções eficientes e preparadas para crescer.</p>
           <p class="en">From gathering requirements to architecture and implementation. I mainly use JavaScript and Python, along with TypeScript, React, Node.js and PostgreSQL, and have experience with APIs, system integrations and process automation. I like building efficient and ready to grow solutions.</p>
@@ -559,17 +562,25 @@
         <li>
           <span class="when"><span class="pt">mar 2026 - atual</span><span class="en">Mar 2026 - now</span></span>
           <div>
-            <h3><span class="pt">Líder Técnico</span><span class="en">Tech Lead</span></h3>
+            <h3><span class="pt">Engenheiro de Software Pleno</span><span class="en">Mid-Level Software Engineer</span></h3>
             <p class="org"><a href="https://gestaoworks.com/" target="_blank" rel="noopener noreferrer">WORKS – Inteligência em Gestão</a></p>
             <ul class="pt">
-              <li>Liderança técnica, gestão de projetos e desenvolvimento de soluções corporativas.</li>
+              <li>Gestão de projetos e desenvolvimento de soluções corporativas.</li>
               <li>Desenvolvo integrações e soluções customizadas na plataforma de ITSM Freshdesk, consumindo APIs com Python e TypeScript, em uma operação com mais de 10 mil chamados.</li>
               <li>Apoio a implementação de uma aplicação web de matrícula de alunos, projetada para atender mais de 50 mil usuários.</li>
             </ul>
             <ul class="en">
-              <li>Technical leadership, project management and enterprise solution development.</li>
+              <li>Project management and enterprise solution development.</li>
               <li>Build integrations and custom solutions on the Freshdesk ITSM platform, consuming APIs with Python and TypeScript, in an operation handling 10,000+ tickets.</li>
               <li>Support the implementation of a student enrollment web application designed to serve 50,000+ users.</li>
+            </ul>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Python</li>
+              <li><span class="pt">IA/LLM</span><span class="en">AI/LLM</span></li>
+              <li>SQL</li>
+              <li>PostgreSQL</li>
             </ul>
           </div>
         </li>
@@ -577,19 +588,31 @@
         <li>
           <span class="when"><span class="pt">fev 2024 - fev 2026</span><span class="en">Feb 2024 - Feb 2026</span></span>
           <div>
-            <h3><span class="pt">Analista de Sistemas Pleno</span><span class="en">Systems Analyst (Mid-level)</span></h3>
+            <h3><span class="pt">Engenheiro de Software Pleno</span><span class="en">Mid-Level Software Engineer</span></h3>
             <p class="org"><a href="https://fiepb.com.br/" target="_blank" rel="noopener noreferrer">FIEPB – Federação das Indústrias do Estado da Paraíba</a></p>
             <ul class="pt">
-              <li>Analista de Sistemas e DBA do ERP TOTVS RM, com foco nos módulos de RH (Folha, Ponto, Gestão de Pessoas e Saúde e Segurança Ocupacional), atendendo mais de 15 unidades no estado.</li>
-              <li>Reduzi de 40 para 7 os relatórios operacionais, reestruturando as consultas SQL.</li>
+              <li>Analista de Sistemas e DBA, responsável pela administração, otimização e automação do ERP TOTVS RM, com foco em processos de RH e suporte a mais de 15 filiais.</li>
+              <li>Especialista nos módulos de Folha de Pagamento, Automação de Ponto, Gestão de Pessoas e Saúde e Segurança Ocupacional.</li>
+              <li>Aumentei a eficiência operacional em mais de 60%, reduzindo de 40 para 7 relatórios com otimizações SQL e lógica dinâmica.</li>
+              <li>Reduzi em mais de 80% a quantidade de relatórios, consolidando mais de 30 em uma única solução com controle de permissões integrado.</li>
+              <li>Automatizei atualizações em massa com Fórmulas Visuais, substituindo várias operações manuais por uma única execução.</li>
               <li>Automatizei processos de ponta a ponta por meio de integrações com APIs REST, conectando múltiplos sistemas e otimizando fluxos operacionais.</li>
-              <li>Fui mentor de um estagiário, organizando o trabalho com Scrum.</li>
+              <li>Fui mentor e orientador técnico de um estagiário, aplicando princípios e práticas de Scrum.</li>
             </ul>
             <ul class="en">
-              <li>Systems Analyst and DBA for TOTVS RM ERP, focused on HR modules (Payroll, Time Tracking, People Management and Occupational Health &amp; Safety), serving 15+ units across the state.</li>
-              <li>Cut operational reports from 40 to 7 by restructuring SQL queries.</li>
+              <li>Systems Analyst and DBA, responsible for administering, optimizing and automating the TOTVS RM ERP, focused on HR processes and supporting 15+ branches.</li>
+              <li>Specialist in the Payroll, Time Tracking Automation, People Management and Occupational Health &amp; Safety modules.</li>
+              <li>Increased operational efficiency by 60%+, cutting reports from 40 to 7 through SQL optimizations and dynamic logic.</li>
+              <li>Reduced the number of reports by 80%+, consolidating 30+ into a single solution with built-in permission control.</li>
+              <li>Automated bulk updates with Visual Formulas, replacing multiple manual operations with a single run.</li>
               <li>Automated end-to-end processes through REST API integrations, connecting multiple systems and optimizing operational workflows.</li>
-              <li>Mentored an intern, organizing the work with Scrum.</li>
+              <li>Mentored and provided technical guidance to an intern, applying Scrum principles and practices.</li>
+            </ul>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>SQL</li>
+              <li>SQL Server</li>
             </ul>
           </div>
         </li>
@@ -597,7 +620,7 @@
         <li>
           <span class="when"><span class="pt">set 2023 - fev 2024</span><span class="en">Sep 2023 - Feb 2024</span></span>
           <div>
-            <h3><span class="pt">Desenvolvedor Full-Stack</span><span class="en">Full-Stack Developer</span></h3>
+            <h3><span class="pt">Engenheiro de Software (Estágio)</span><span class="en">Software Engineer (Intern)</span></h3>
             <p class="org"><a href="https://fiepb.com.br/iel" target="_blank" rel="noopener noreferrer">IEL – Instituto Euvaldo Lodi</a></p>
             <ul class="pt">
               <li>Modelei processos internos na plataforma BPMS (Zeev) com formulários em HTML, CSS, JavaScript, jQuery e Bootstrap.</li>
@@ -609,6 +632,12 @@
               <li>Built an internal form that standardized external requests to the department.</li>
               <li>Built a plain-JavaScript Kanban board integrated with the BPMS API to track process progress in real time.</li>
             </ul>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>jQuery</li>
+              <li>Bootstrap</li>
+              <li>XAMPP</li>
+            </ul>
           </div>
         </li>
 
@@ -618,12 +647,16 @@
             <h3><span class="pt">Monitor de Engenharia de Software</span><span class="en">Software Engineering Teaching Assistant</span></h3>
             <p class="org"><a href="https://www.ufcg.edu.br/" target="_blank" rel="noopener noreferrer">UFCG – Universidade Federal de Campina Grande</a> <span class="note">· <span class="pt">Prof. Rohit Gheyi</span><span class="en">Prof. Rohit Gheyi</span></span></p>
             <ul class="pt">
-              <li>Dei suporte aos alunos, presencial e remotamente, em UML, Scrum, XP, análise e testes de software.</li>
-              <li>Liderei a equipe de monitores no segundo período, padronizando e organizando as atividades do grupo.</li>
+              <li>Dei suporte prático e teórico aos alunos, presencial e remotamente, em modelagem UML, Scrum, XP, análise e testes de software.</li>
+              <li>Auxiliei no desenvolvimento e na melhoria de projetos de software e apoiei o professor na correção.</li>
+              <li>Liderei a equipe de monitores no segundo período.</li>
+              <li>Organizei cronogramas, materiais de estudo e dicas em uma página pública no Notion.</li>
             </ul>
             <ul class="en">
-              <li>Supported students, in person and remotely, on UML, Scrum, XP, software analysis and testing.</li>
-              <li>Led the teaching assistant team in the second term, standardizing and organizing the group's work.</li>
+              <li>Provided hands-on and theoretical support to students, in person and remotely, on UML modeling, Scrum, XP, software analysis and testing.</li>
+              <li>Helped develop and improve software projects and assisted the professor with grading them.</li>
+              <li>Led the teaching assistant team in the second term.</li>
+              <li>Organized schedules, study materials and tips on a public Notion page.</li>
             </ul>
           </div>
         </li>
@@ -631,17 +664,23 @@
         <li>
           <span class="when"><span class="pt">dez 2022 - set 2023</span><span class="en">Dec 2022 - Sep 2023</span></span>
           <div>
-            <h3><span class="pt">Diretor de Qualidade · Dev Full-Stack · QA</span><span class="en">Quality Director · Full-Stack Dev · QA</span></h3>
+            <h3><span class="pt">Diretor de Qualidade · Engenheiro de Software · QA</span><span class="en">Quality Director · Software Engineer · QA</span></h3>
             <p class="org"><a href="https://www.instagram.com/codexjr/" target="_blank" rel="noopener noreferrer">CodeX Jr. <span class="pt">(Empresa Júnior)</span><span class="en">(Junior Enterprise)</span></a></p>
             <ul class="pt">
-              <li>Como Diretor de Qualidade, reestruturei a diretoria, criei guias de padronização e uma trilha de capacitação em QA.</li>
-              <li>Como dev Full-Stack, desenvolvi interfaces responsivas com React e TypeScript em dois projetos internos.</li>
+              <li>Como Diretor de Qualidade (fev - set 2023), reestruturei a diretoria, criei formulários de feedback interno e externo, guias de padronização, documentação técnica e uma trilha de capacitação em QA, além de colaborar nos escopos de projetos.</li>
+              <li>Como Engenheiro de Software (dez 2022 - set 2023), atuei como Full-Stack com foco em front-end, criando interfaces responsivas com React, TypeScript e JavaScript em dois projetos internos, com contribuições pontuais em refatorações no back-end.</li>
               <li>Como QA, atuei também como Scrum Master: conduzi dailies e retrospectivas, defini metas de sprint e mantive o backlog.</li>
             </ul>
             <ul class="en">
-              <li>As Quality Director, restructured the department and created standardization guides and a QA training track.</li>
-              <li>As a Full-Stack dev, built responsive interfaces with React and TypeScript on two internal projects.</li>
+              <li>As Quality Director (Feb - Sep 2023), restructured the department, created internal and external feedback forms, standardization guides, technical documentation and a QA training track, and helped define project scopes.</li>
+              <li>As Software Engineer (Dec 2022 - Sep 2023), worked full-stack with a front-end focus, building responsive interfaces with React, TypeScript and JavaScript on two internal projects, with occasional back-end refactoring.</li>
               <li>As QA, also served as Scrum Master: ran dailies and retrospectives, set sprint goals and kept the backlog up to date.</li>
+            </ul>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>Prisma</li>
+              <li>PostgreSQL</li>
             </ul>
           </div>
         </li>
